@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_refugio_imv_refugio_imv,refugio_imv.refugio_imv,model_refugio_imv_refugio_imv,base.group_user,1,1,1,1

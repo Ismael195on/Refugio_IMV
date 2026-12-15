@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="refugio_imv.list">
+      <field name="name">refugioIMV list</field>
+      <field name="model">refugio_imv.refugio_imv</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </tree>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="refugio_imv.action_window">
+      <field name="name">refugioIMV window</field>
+      <field name="res_model">refugio_imv.refugio_imv</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="refugio_imv.action_server">
+      <field name="name">refugioIMV server</field>
+      <field name="model_id" ref="model_refugio_imv_refugio_imv"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "tree,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="refugioIMV" id="refugio_imv.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="refugio_imv.menu_1" parent="refugio_imv.menu_root"/>
+    <menuitem name="Menu 2" id="refugio_imv.menu_2" parent="refugio_imv.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="refugio_imv.menu_1_list" parent="refugio_imv.menu_1"
+              action="refugio_imv.action_window"/>
+    <menuitem name="Server to list" id="refugio_imv" parent="refugio_imv.menu_2"
+              action="refugio_imv.action_server"/>
+-->
+  </data>
+</odoo>
